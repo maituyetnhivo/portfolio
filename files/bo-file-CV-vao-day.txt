@@ -1,0 +1,1 @@
+Bỏ file CV PDF vào thư mục này, rồi điền đường dẫn vào config.js
