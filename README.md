@@ -1,35 +1,7 @@
-# Portfolio Nhi Vo
-
-Website tĩnh, không cần cài đặt hay build.
-
-## Đưa lên GitHub Pages
-
-1. Trên GitHub, tạo repository **public** tên `TEN-GITHUB-CUA-BAN.github.io`.
-2. Chọn **Add file > Upload files**, kéo **toàn bộ nội dung bên trong** thư mục này vào, rồi bấm **Commit changes**. File `index.html` phải nằm ngay ngoài cùng.
-3. Vào **Settings > Pages**, phần Source chọn **Deploy from a branch**, branch `main`, thư mục `/ (root)`, bấm **Save**.
-4. Đợi vài phút rồi mở `https://TEN-GITHUB-CUA-BAN.github.io`.
-
-Nếu bạn đã có trang ở repository đó, hãy sao lưu trước, vì `index.html` mới sẽ thay file cũ.
-
-## Đổi ảnh
-
-1. Vào thư mục của trang trong `images`.
-2. Đặt tên ảnh mới **giống hệt** ảnh cũ, ví dụ `01-portrait.jpg`, rồi thay file.
-3. Commit, đợi vài phút và tải lại trang bằng Ctrl+Shift+R (Mac: Cmd+Shift+R).
-
-- Ảnh tự cắt cho vừa khung, nên để nhân vật ở giữa.
-- Dùng đuôi khác cũng được (`.jpeg`, `.png`, `.webp`), nhưng phải **xóa file `.jpg` cũ** cùng tên.
-- Ảnh iPhone đuôi `.heic` không dùng được trên web, hãy đổi sang JPG trước.
-- Nên để mỗi ảnh dưới 1 MB, cạnh dài khoảng 1600 px.
-- **Muốn ẩn một ảnh thì xóa file đó.** Ô ảnh sẽ tự biến mất.
-
-## Thêm LinkedIn, CV và phần "What I learned"
-
-Mở `config.js` và điền vào giữa hai dấu nháy. Mục để trống sẽ tự ẩn.
-
-## Sửa chữ
-
-Mở `index.html`, `about.html` hoặc `hoianese.html`, tìm câu cần sửa và gõ đè.
+## Thay doi page:
+Bat terminal:
+cd Documents/nhi-vo-portfolio
+git add . && git commit -m "Cap nhat anh" && git push
 
 ## Danh sách ảnh
 
