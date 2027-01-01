@@ -90,7 +90,7 @@ Hai file PDF tạp chí (bản trích) nằm trong `files/`.
 | `05-competition-achieve.jpg` | Đã có ảnh |
 | `06-bon-voyage-1.jpg` | Đã có ảnh |
 | `07-bon-voyage-2.jpg` | Đã có ảnh |
-| `09-hosting.jpg` | **Cần thêm:** Nhi làm host hoặc hỗ trợ sự kiện |
+| `09-hosting.jpg` | **Cần thêm:** Nhi làm host. Ô này rất dẹt, chọn ảnh ngang, Nhi ở giữa ảnh |
 | `10-team.jpg` | **Cần thêm:** team marketing sinh viên |
 | `11-with-lecturers.jpg` | **Cần thêm:** Nhi cùng thầy cô hướng dẫn |
 | `12-behind-the-scenes.jpg` | **Cần thêm:** lúc quay, chụp hoặc họp nội dung |

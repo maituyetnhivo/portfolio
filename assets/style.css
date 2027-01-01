@@ -48,6 +48,11 @@ html{scroll-padding-top:72px}
 .site-shots:has([data-slot]:not([hidden])) img{aspect-ratio:1316/914}
 .did{display:flex;flex-direction:column}
 .did>div{margin-top:auto}
+.did>.fill{position:relative;flex:1 1 0;min-height:84px;margin-top:0}
+.fill>*{position:absolute;inset:0;width:100%;height:100%!important}
+.fill:not([hidden])+div{margin-top:16px}
+.fill .slot{padding:6px}
+@media (max-width:700px){.did>.fill{flex:none;aspect-ratio:3/2}}
 .posters{display:flex;flex-direction:column;gap:16px}
 .posters>div{display:flex;gap:16px}
 .posters img{flex:var(--r) 1 0;min-width:0;display:block;object-fit:cover}
