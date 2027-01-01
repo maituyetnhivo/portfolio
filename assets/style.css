@@ -18,7 +18,11 @@ h1,h2,h3{text-wrap:balance}
 .filter{font:inherit;font-size:15px;min-height:44px;padding:8px 18px;border:1.5px solid #252525;background:transparent;color:#252525;cursor:pointer}
 .filter[aria-pressed=true]{background:#252525;color:#f7f5f0}
 @media (max-width:600px){.pair{height:210px!important}}
+.photos:not(:has([data-photo]:not([hidden]))){display:none!important}
 [data-profiles] a{display:block;width:max-content}
 @keyframes thread{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
 .thread{animation:thread 5s ease-in-out}
 @media (prefers-reduced-motion:reduce){.thread{animation:none}html{scroll-behavior:auto}}
+.slot{box-sizing:border-box;border:2px dashed currentColor;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:16px;text-align:center;font-size:15px;line-height:1.4;overflow-wrap:anywhere}
+.slot b{font-weight:600}
+@media (max-width:600px){.wide{grid-column:1/-1}}

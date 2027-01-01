@@ -8,8 +8,5 @@ const SITE = {
 
   // Link tới trang Impressum và trang chính sách dữ liệu, khi bạn có
   impressum: "",
-  privacy: "",
-
-  // Vài câu tiếng Anh cho mục "What I learned" ở trang Hoianese
-  hoianeseLearned: ""
+  privacy: ""
 };
