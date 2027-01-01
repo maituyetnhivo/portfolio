@@ -19,9 +19,10 @@ git add . && git commit -m "Cap nhat anh" && git push
 | `03-hoianese.jpg` | Đã có ảnh |
 | `04-y-factor-2024.jpg` | Đã có ảnh |
 | `05-y-factor.jpg` | Đã có ảnh |
-| `06-skills-club.jpg` | **Cần thêm:** một buổi training hoặc teambuilding của Skills Club |
-| `07-hoian-in-pieces-1.jpg` | Đã có ảnh |
-| `08-hoian-storybook.jpg` | Đã có ảnh |
+| `06-skills-club.jpg` | **Cần thêm:** ảnh Skills Club số 1, nằm ngang |
+| `06-skills-club-2.jpg` | **Cần thêm:** ảnh Skills Club số 2. Có đủ 2 ảnh thì 4 ảnh ở hai ô Skills Club và 19 Train mới hiện |
+| `07-storybook-1.jpg` | **Cần thêm:** ảnh sách số 1, nằm dọc hoặc vuông |
+| `08-storybook-2.jpg` | **Cần thêm:** ảnh sách số 2, nằm dọc hoặc vuông |
 | `09-ecotourism.jpg` | **Cần thêm:** Nhi thuyết trình hoặc đi khảo sát |
 | `10-rice-straws.jpg` | **Cần thêm:** ống hút gạo, hoặc lúc pitching |
 | `11-award-volunteer.jpg` | **Cần thêm:** Nhi nhận giải Most Outstanding Volunteer |
@@ -113,6 +114,10 @@ Hai file PDF tạp chí (bản trích) nằm trong `files/`.
 | `29-poster-global-understanding.jpg` | Đã có ảnh |
 | `30-poster-explore-vietnam.jpg` | Đã có ảnh |
 | `31-poster-uniform.jpg` | Đã có ảnh |
+| `32-post-ban-gioc.jpg` | Đã có ảnh |
+| `33-post-tam-giac-mach.jpg` | Đã có ảnh |
+| `34-post-hoi-an-soul.jpg` | Đã có ảnh |
+| `35-post-vua-meo.jpg` | Đã có ảnh |
 
 ### Trang Community: `images/community/`
 
