@@ -56,3 +56,4 @@ html{scroll-padding-top:72px}
 .posters>div{display:flex;gap:16px}
 .posters img{flex:var(--r) 1 0;min-width:0;display:block;object-fit:cover}
 @media (max-width:600px){.posters{flex-flow:row wrap;gap:12px}.posters>div{display:contents}.posters img{flex:none;width:calc((100% - 13px)*var(--m))}}
+@media (max-width:600px){.duo{grid-template-columns:1fr 1fr!important;column-gap:12px!important}.duo:not(:has(img)){row-gap:24px!important}}

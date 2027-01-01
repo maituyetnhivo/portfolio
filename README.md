@@ -123,29 +123,29 @@ Dùng ảnh .jpg hoặc .png. Ảnh .heic của iPhone phải xuất sang .jpg t
 
 | File | Nội dung |
 |---|---|
-| `01-skills-club-wide.jpg` | **Cần thêm:** ảnh ngang, cả câu lạc bộ |
-| `02-talkshow.jpg` | **Cần thêm:** một buổi talkshow có diễn giả |
-| `03-training.jpg` | **Cần thêm:** buổi training hoặc teambuilding |
-| `04-team.jpg` | **Cần thêm:** Nhi cùng ban điều hành |
-| `08-as-member.jpg` | **Cần thêm:** Nhi lúc mới vào câu lạc bộ |
-| `09-as-head-of-events.jpg` | **Cần thêm:** Nhi lúc làm trưởng ban sự kiện |
-| `10-as-deputy-head.jpg` | **Cần thêm:** Nhi lúc làm phó chủ nhiệm |
-| `11-sunday-talkshow.jpg` | **Cần thêm:** talkshow Chủ nhật |
-| `12-7-days.jpg` | **Cần thêm:** 7 Days with Skills Club DTU |
-| `13-online.jpg` | **Cần thêm:** ảnh chụp màn hình một buổi online mùa dịch |
-| `14-camping.jpg` | **Cần thêm:** cắm trại, teambuilding hoặc tình nguyện |
-| `15-moment-1.jpg` | **Cần thêm:** ảnh tự chọn |
-| `16-moment-2.jpg` | **Cần thêm:** ảnh tự chọn |
-| `17-moment-3.jpg` | **Cần thêm:** ảnh tự chọn |
-| `18-19train-member.jpg` | **Cần thêm:** Nhi năm đầu ở 19 Train (2022) |
-| `19-y-factor-2023-nhi.jpg` | **Cần thêm:** Nhi tại The Y Factor 2023 |
-| `20-y-factor-2024-nhi.jpg` | **Cần thêm:** Nhi tại The Y Factor 2024 |
-| `21-kickoff-2024.jpg` | **Cần thêm:** kick-off 2024 |
-| `22-training-2024.jpg` | **Cần thêm:** buổi đào tạo 2024 |
-| `23-final-2024.jpg` | **Cần thêm:** chung kết 2024 |
-| `24-backstage-2024.jpg` | **Cần thêm:** hậu trường, ban sự kiện đang làm việc |
-| `25-19train-team.jpg` | **Cần thêm:** Nhi cùng team 19 Train |
-| `26-volunteer-award.jpg` | **Cần thêm:** Nhi nhận giải Most Outstanding Volunteer |
+| `01-skills-club-wide.jpg` | Đã có ảnh |
+| `02-talkshow.jpg` | Đã có ảnh |
+| `03-training.jpg` | Đã có ảnh |
+| `04-team.jpg` | Đã có ảnh |
+| `08-as-member.jpg` | Đã có ảnh |
+| `09-as-head-of-events.jpg` | Đã có ảnh |
+| `10-as-deputy-head.jpg` | Đã có ảnh |
+| `11-sunday-talkshow.jpg` | Đã có ảnh |
+| `12-7-days.jpg` | Đã có ảnh |
+| `13-online.jpg` | Đã có ảnh |
+| `14-camping.jpg` | Đã có ảnh |
+| `15-moment-1.jpg` | Đã có ảnh |
+| `16-moment-2.jpg` | Đã có ảnh |
+| `17-moment-3.jpg` | Đã có ảnh |
+| `18-19train-member.jpg` | Đã có ảnh |
+| `19-y-factor-2023-nhi.jpg` | Đã có ảnh |
+| `20-y-factor-2024-nhi.jpg` | Đã có ảnh |
+| `21-kickoff-2024.jpg` | Đã có ảnh |
+| `22-training-2024.jpg` | Đã có ảnh |
+| `23-final-2024.jpg` | Đã có ảnh |
+| `24-backstage-2024.jpg` | Đã có ảnh |
+| `25-19train-team.jpg` | Đã có ảnh |
+| `26-volunteer-award.jpg` | Đã có ảnh |
 | `05-19train-event.jpg` | Đã có ảnh |
 | `06-y-factor.jpg` | Đã có ảnh |
 | `07-y-factor-2024.jpg` | Đã có ảnh |
