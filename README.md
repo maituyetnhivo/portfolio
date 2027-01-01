@@ -44,7 +44,6 @@ git add . && git commit -m "Cap nhat anh" && git push
 | `04-italy-tui.jpg` | **Cần thêm:** Nhi trong đồng phục, cùng đồng nghiệp ở TUI Blue |
 | `05-hoian-team.jpg` | **Cần thêm:** Nhi với team Hoianese hoặc người dân phố cổ |
 | `06-ingolstadt.jpg` | **Cần thêm:** Nhi ở trường WFI, cùng bạn học hoặc trong phố Ingolstadt |
-| `07-on-stage.jpg` | **Cần thêm:** Nhi cầm mic hoặc trình bày trước khán giả |
 | `08-lens-local-portrait.jpg` | **Cần thêm:** chân dung người địa phương |
 | `09-lens-street-life.jpg` | **Cần thêm:** đời thường trên phố |
 | `10-lens-architecture.jpg` | **Cần thêm:** kiến trúc châu Âu |
