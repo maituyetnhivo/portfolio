@@ -112,7 +112,7 @@ Hai file PDF tạp chí (bản trích) nằm trong `files/`.
 | `28-poster-hong-kong.jpg` | Đã có ảnh |
 | `29-poster-global-understanding.jpg` | Đã có ảnh |
 | `32-post-ban-gioc.jpg` | Đã có ảnh |
-| `34-post-hoi-an-soul.jpg` | Đã có ảnh |
+| `33-post-tam-giac-mach.jpg` | Đã có ảnh |
 
 ### Trang Community: `images/community/`
 
