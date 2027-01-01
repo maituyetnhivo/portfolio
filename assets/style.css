@@ -62,3 +62,8 @@ html{scroll-padding-top:72px}
 @media (max-width:600px){.trio{flex-wrap:wrap;gap:20px 16px}.trio>div{flex:1 1 40%}.trio>div:first-child{flex-basis:100%}.last{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.last p{margin:0!important}}
 .pages{display:grid;grid-template-columns:.818fr .818fr .707fr .707fr;gap:16px;margin-top:40px}
 @media (max-width:600px){.pages{grid-template-columns:1fr 1fr}}
+/* Tone am cho anh chup. Muon am hon: tang so trong sepia. Muon bo: xoa dong duoi. */
+.warm{filter:sepia(.3) saturate(1.08) hue-rotate(-8deg) brightness(.98)}
+.face{position:relative;min-height:500px}
+.face>img{position:absolute;inset:0;height:100%}
+@media (max-width:860px){.face{min-height:0;aspect-ratio:4/5}}

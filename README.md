@@ -8,6 +8,8 @@ git add . && git commit -m "Cap nhat anh" && git push
 Ảnh nào ghi **Cần thêm** thì chưa có, và chỗ đó tự ẩn trên web. Mở trang trên máy sẽ thấy khung nét đứt ghi tên file.
 Đặt tên ảnh đúng như trong bảng, bỏ vào đúng thư mục là hiện ra. Dùng .jpg hoặc .png.
 
+Ảnh chụp có `class="warm"` sẽ tự ngả màu ấm trên web, file ảnh không bị sửa. Chỉnh độ ấm ở dòng `.warm` trong `assets/style.css`.
+
 `images/preview.jpg` là ảnh xem trước khi gửi link. Đổi địa chỉ web thì phải đổi dòng `og:image` trong 5 file .html.
 
 ### Trang chủ: `images/home/`
