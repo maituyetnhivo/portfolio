@@ -21,8 +21,8 @@ git add . && git commit -m "Cap nhat anh" && git push
 | `05-y-factor.jpg` | Đã có ảnh |
 | `06-skills-club.jpg` | Đã có ảnh |
 | `06-skills-club-2.jpg` | Đã có ảnh |
-| `07-storybook-1.jpg` | **Cần thêm:** ảnh sách số 1, nằm dọc hoặc vuông |
-| `08-storybook-2.jpg` | **Cần thêm:** ảnh sách số 2, nằm dọc hoặc vuông |
+| `07-storybook-1.jpg` | Đã có ảnh |
+| `08-storybook-2.jpg` | Đã có ảnh |
 | `09-ecotourism.jpg` | Đã có ảnh |
 | `10-rice-straws.jpg` | Đã có ảnh |
 | `11-award-volunteer.jpg` | Đã có ảnh |
