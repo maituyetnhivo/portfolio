@@ -44,8 +44,7 @@ html{scroll-padding-top:72px}
 .twin-photos p,.site-shots p{margin:8px 0 0;font-size:15px}
 .twin:has([data-slot][hidden]) .twin-photos,.twin:has([data-slot][hidden])+.twin .twin-photos{display:none}
 .site-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:20px}
-.site-shots img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 0}
-.site-shots:has([data-slot]:not([hidden])) img{aspect-ratio:1316/914}
+.site-shots img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 0}
 .did{display:flex;flex-direction:column}
 .did>div{margin-top:auto}
 .did>.fill{position:relative;flex:1 1 0;min-height:84px;margin-top:0}

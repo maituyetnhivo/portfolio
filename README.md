@@ -14,23 +14,23 @@ git add . && git commit -m "Cap nhat anh" && git push
 
 | File | Nội dung |
 |---|---|
-| `01-portrait.jpg` | **Cần thêm:** chân dung chính, nhìn vào ống kính |
-| `02-about-at-work.jpg` | **Cần thêm:** Nhi đang làm việc, quay hoặc chụp ở Hội An |
+| `01-portrait.jpg` | Đã có ảnh |
+| `02-about-at-work.jpg` | Đã có ảnh |
 | `03-hoianese.jpg` | Đã có ảnh |
 | `04-y-factor-2024.jpg` | Đã có ảnh |
 | `05-y-factor.jpg` | Đã có ảnh |
-| `06-skills-club.jpg` | **Cần thêm:** ảnh Skills Club số 1, nằm ngang |
-| `06-skills-club-2.jpg` | **Cần thêm:** ảnh Skills Club số 2. Có đủ 2 ảnh thì 4 ảnh ở hai ô Skills Club và 19 Train mới hiện |
+| `06-skills-club.jpg` | Đã có ảnh |
+| `06-skills-club-2.jpg` | Đã có ảnh |
 | `07-storybook-1.jpg` | **Cần thêm:** ảnh sách số 1, nằm dọc hoặc vuông |
 | `08-storybook-2.jpg` | **Cần thêm:** ảnh sách số 2, nằm dọc hoặc vuông |
-| `09-ecotourism.jpg` | **Cần thêm:** Nhi thuyết trình hoặc đi khảo sát |
-| `10-rice-straws.jpg` | **Cần thêm:** ống hút gạo, hoặc lúc pitching |
-| `11-award-volunteer.jpg` | **Cần thêm:** Nhi nhận giải Most Outstanding Volunteer |
-| `12-award-19train.jpg` | **Cần thêm:** team 19 Train cùng cúp hoặc giấy chứng nhận |
-| `13-award-top3.jpg` | **Cần thêm:** nhóm thuyết trình lúc nhận giải Top 3 |
-| `14-award-scholarship.jpg` | **Cần thêm:** lễ trao học bổng hoặc giấy chứng nhận |
-| `15-speaking.jpg` | **Cần thêm:** Nhi phát biểu tại Student Global Tourism Forum |
-| `16-contact.jpg` | **Cần thêm:** ảnh cười tự nhiên, ngoài trời |
+| `09-ecotourism.jpg` | Đã có ảnh |
+| `10-rice-straws.jpg` | Đã có ảnh |
+| `11-award-volunteer.jpg` | Đã có ảnh |
+| `12-award-19train.jpg` | Đã có ảnh |
+| `13-award-top3.jpg` | Đã có ảnh |
+| `14-award-scholarship.jpg` | Đã có ảnh |
+| `15-speaking.jpg` | Đã có ảnh |
+| `16-contact.jpg` | Đã có ảnh |
 | `17-bon-voyage-1.jpg` | Đã có ảnh |
 | `18-bon-voyage-2.jpg` | Đã có ảnh |
 
@@ -38,12 +38,12 @@ git add . && git commit -m "Cap nhat anh" && git push
 
 | File | Nội dung |
 |---|---|
-| `01-wide-portrait.jpg` | **Cần thêm:** ảnh ngang khổ lớn, Nhi trong một khung cảnh có không gian |
-| `02-student-life.jpg` | **Cần thêm:** Nhi thời sinh viên ở Đà Nẵng, cùng bạn bè hoặc trong giờ thực hành |
-| `03-graduation.jpg` | **Cần thêm:** tốt nghiệp hoặc hoạt động ở Duy Tân |
-| `04-italy-tui.jpg` | **Cần thêm:** Nhi trong đồng phục, cùng đồng nghiệp ở TUI Blue |
-| `05-hoian-team.jpg` | **Cần thêm:** Nhi với team Hoianese hoặc người dân phố cổ |
-| `06-ingolstadt.jpg` | **Cần thêm:** Nhi ở trường WFI, cùng bạn học hoặc trong phố Ingolstadt |
+| `01-wide-portrait.jpg` | Đã có ảnh |
+| `02-student-life.jpg` | Đã có ảnh |
+| `03-graduation.jpg` | Đã có ảnh |
+| `04-italy-tui.jpg` | Đã có ảnh |
+| `05-hoian-team.jpg` | Đã có ảnh |
+| `06-ingolstadt.jpg` | Đã có ảnh |
 | `08-lens-local-portrait.jpg` | **Cần thêm:** chân dung người địa phương |
 | `09-lens-street-life.jpg` | **Cần thêm:** đời thường trên phố |
 | `10-lens-architecture.jpg` | **Cần thêm:** kiến trúc châu Âu |
@@ -56,9 +56,9 @@ git add . && git commit -m "Cap nhat anh" && git push
 | `01-hotel.jpg` | Đã có ảnh |
 | `02-walking-tour.jpg` | Đã có ảnh |
 | `03-cycling-tour.jpg` | Đã có ảnh |
-| `04-nhi-at-work.jpg` | **Cần thêm:** Nhi ở hậu trường, đang quay, chụp hoặc phỏng vấn người dân |
-| `05-old-website.jpg` | **Cần thêm:** ảnh chụp màn hình website cũ |
-| `06-website-after.jpg` | Đã có ảnh |
+| `04-nhi-at-work.jpg` | Đã có ảnh |
+| `05-website-story.jpg` | Đã có ảnh |
+| `06-website-tours.jpg` | Đã có ảnh |
 | `07-tiktok.jpg` | Đã có ảnh |
 | `08-storybook-cover.jpg` | Đã có ảnh |
 | `09-storybook-inside.jpg` | Đã có ảnh |
