@@ -111,12 +111,8 @@ Hai file PDF tạp chí (bản trích) nằm trong `files/`.
 | `27-poster-virtual-exchange.jpg` | Đã có ảnh |
 | `28-poster-hong-kong.jpg` | Đã có ảnh |
 | `29-poster-global-understanding.jpg` | Đã có ảnh |
-| `30-poster-explore-vietnam.jpg` | Đã có ảnh |
-| `31-poster-uniform.jpg` | Đã có ảnh |
 | `32-post-ban-gioc.jpg` | Đã có ảnh |
-| `33-post-tam-giac-mach.jpg` | Đã có ảnh |
 | `34-post-hoi-an-soul.jpg` | Đã có ảnh |
-| `35-post-vua-meo.jpg` | Đã có ảnh |
 
 ### Trang Community: `images/community/`
 
